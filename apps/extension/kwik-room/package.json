@@ -2,7 +2,7 @@
   "name": "kwik-room",
   "displayName": "KwikRoom",
   "version": "1.0.0",
-  "description": "room",
+  "description": "Create secure, encrypted chat rooms, collaborate, or play real-time multiplayer mini-games directly in your browser.",
   "author": "ashish",
   "scripts": {
     "dev": "plasmo dev",
